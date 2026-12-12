@@ -1,0 +1,117 @@
+{
+ "uav_refs_top": {
+  "asiexpedition2026": 54,
+  "asiexpedition2025": 32,
+  "lynchhartunpublished": 27,
+  "asiexpedition2024": 25,
+  "strycker2020": 13,
+  "lynchunpublished": 7,
+  "pfeifer2019": 6,
+  "korczak-abshire2026uav": 6
+ },
+ "uav_regions": {
+  "48.1": 191
+ },
+ "uav_species": {
+  "gentoo": 90,
+  "chinstrap": 74,
+  "adelie": 27
+ },
+ "uav_seasons": [
+  2014,
+  2025
+ ],
+ "step": {
+  "n": 124,
+  "n_by_later": {
+   "ground": 63,
+   "uav": 61
+  },
+  "mean_pctyr_by_later": {
+   "ground": -6.936026734514067,
+   "uav": 4.471084123596891
+  },
+  "mean_years_by_later": {
+   "ground": 4.73015873015873,
+   "uav": 6.918032786885246
+  },
+  "uav_minus_ground_pctyr": 11.44176194360655,
+  "ci": [
+   5.4901883583993545,
+   17.393335528813747
+  ]
+ },
+ "doy_drift_days_per_decade": {
+  "est": 1.8392648636656024,
+  "ci": [
+   -0.0021546287087113036,
+   3.680684356039916
+  ],
+  "n": 1337,
+  "n_ss": 119
+ },
+ "timing_by_species": {
+  "adelie": {
+   "n": 162,
+   "per10": -2.659511547813531,
+   "ci": [
+    -5.893691326853345,
+    0.6858182592172968
+   ]
+  },
+  "chinstrap": {
+   "n": 394,
+   "per10": -1.7126265738005353,
+   "ci": [
+    -3.7526870822579106,
+    0.370675109417995
+   ]
+  },
+  "gentoo": {
+   "n": 781,
+   "per10": -1.8500438832250055,
+   "ci": [
+    -4.126925311450302,
+    0.48091100676248555
+   ]
+  }
+ },
+ "composition": {
+  "adelie": {
+   "all_sites": 75,
+   "shared": 32,
+   "median_shared_raw": -2.432844509177212,
+   "median_ground": -2.6479234274113583,
+   "n_extra": 43,
+   "median_extra": 0.8489371708919391,
+   "extra_regions": {
+    "88.1": 32,
+    "48.1": 6,
+    "48.2": 4,
+    "58.4.1": 1
+   }
+  },
+  "chinstrap": {
+   "all_sites": 66,
+   "shared": 52,
+   "median_shared_raw": -2.014767026779596,
+   "median_ground": -2.014767026779596,
+   "n_extra": 14,
+   "median_extra": -1.392370685017108,
+   "extra_regions": {
+    "48.1": 14
+   }
+  },
+  "gentoo": {
+   "all_sites": 62,
+   "shared": 55,
+   "median_shared_raw": 2.902713085002828,
+   "median_ground": 3.4155917103909417,
+   "n_extra": 7,
+   "median_extra": 2.2374203354016853,
+   "extra_regions": {
+    "48.1": 7
+   }
+  }
+ }
+}
