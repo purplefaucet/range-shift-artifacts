@@ -1,0 +1,112 @@
+{
+ "3": {
+  "main_n": 92,
+  "main_mean": -169.6,
+  "museum_n": 14,
+  "museum_mean": -47.6,
+  "diff_museum_minus_main": 122.0,
+  "diff_ci": [
+   10.3,
+   226.4
+  ],
+  "p_two_sided": 0.0308,
+  "mannwhitney_p": 0.0267,
+  "paired_n": 12,
+  "paired_main_mean": -255.9,
+  "paired_museum_mean": -70.9,
+  "paired_diff": 185.0,
+  "paired_ci": [
+   74.0,
+   283.7
+  ],
+  "paired_wilcoxon_p": 0.0137
+ },
+ "1": {
+  "main_n": 93,
+  "main_mean": -179.0,
+  "museum_n": 15,
+  "museum_mean": -29.6,
+  "diff_museum_minus_main": 149.4,
+  "diff_ci": [
+   12.7,
+   293.3
+  ],
+  "p_two_sided": 0.0334,
+  "mannwhitney_p": 0.0635,
+  "paired_n": 13,
+  "paired_main_mean": -269.0,
+  "paired_museum_mean": -34.2,
+  "paired_diff": 234.8,
+  "paired_ci": [
+   89.7,
+   380.0
+  ],
+  "paired_wilcoxon_p": 0.0156
+ },
+ "5": {
+  "main_n": 93,
+  "main_mean": -151.3,
+  "museum_n": 16,
+  "museum_mean": -26.4,
+  "diff_museum_minus_main": 124.9,
+  "diff_ci": [
+   53.5,
+   199.9
+  ],
+  "p_two_sided": 0.0004,
+  "mannwhitney_p": 0.00656,
+  "paired_n": 13,
+  "paired_main_mean": -206.6,
+  "paired_museum_mean": -31.6,
+  "paired_diff": 175.0,
+  "paired_ci": [
+   67.5,
+   290.3
+  ],
+  "paired_wilcoxon_p": 0.0156
+ },
+ "10": {
+  "main_n": 92,
+  "main_mean": -76.7,
+  "museum_n": 16,
+  "museum_mean": -11.1,
+  "diff_museum_minus_main": 65.6,
+  "diff_ci": [
+   30.0,
+   99.8
+  ],
+  "p_two_sided": 0.0008,
+  "mannwhitney_p": 0.0928,
+  "paired_n": 13,
+  "paired_main_mean": -85.4,
+  "paired_museum_mean": -13.7,
+  "paired_diff": 71.7,
+  "paired_ci": [
+   7.8,
+   152.1
+  ],
+  "paired_wilcoxon_p": 0.125
+ },
+ "p": {
+  "main_n": 92,
+  "main_mean": -121.0,
+  "museum_n": 16,
+  "museum_mean": -25.2,
+  "diff_museum_minus_main": 95.8,
+  "diff_ci": [
+   43.8,
+   150.2
+  ],
+  "p_two_sided": 0.0002,
+  "mannwhitney_p": 0.077,
+  "paired_n": 13,
+  "paired_main_mean": -142.9,
+  "paired_museum_mean": -39.7,
+  "paired_diff": 103.2,
+  "paired_ci": [
+   -9.5,
+   257.0
+  ],
+  "paired_wilcoxon_p": 0.34
+ }
+}
