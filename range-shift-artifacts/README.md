@@ -46,6 +46,14 @@ python3 scripts/analyze.py herps_raw.parquet out 1950 1989 2010 2025 100 --main-
 python3 scripts/figure.py out                                               # Figure 2, written into out/
 ```
 
+Version 2 checks (`revision-v2/`), answering aiXiv's automated review of version 1:
+
+```
+python3 revision-v2/scripts/sens_orth.py ortho.parquet revision-v2/orth 100           # Orthoptera edges from 1, 3, 5, 10 cells and 95th percentile
+python3 revision-v2/scripts/sens_herps.py herps_raw.parquet revision-v2/herps 50      # same for herps, all records and specimens only
+python3 revision-v2/scripts/compare_herps.py revision-v2/herps/sens_species.pkl revision-v2/herps/compare.json   # specimens-only vs all records
+```
+
 Effort matching is random, so reruns differ slightly.
 
 ## Files
@@ -54,11 +62,12 @@ Effort matching is random, so reruns differ slightly.
 - `orthoptera/*.log`: scan, attrition, evenness and specimens-only logs.
 - `herpetofauna/results/results_*.json`: every estimate in the paper's herpetofauna results and Table 1 (shifts in degrees of latitude; ×111 for km).
 - `herpetofauna/results/species_shifts_*.csv`: per-species northern, southern, midpoint and width shifts.
-- `paper/`: manuscript (Markdown and PDF), figures, and the Figure 1 script.
+- `revision-v2/`: version 2 scripts and results (`sens_orth.json`, `sens_results.json`, `compare.json`; the per-species pickle is rebuilt by sens_herps.py).
+- `paper/`: manuscript version 2 (Markdown and PDF), figures, and the Figure 1 script.
 
 ## Known limits
 
-See section 5 of the paper. In short: two groups, one region, no simulation of detection power, crude edge metric, identifications not checked, introduced herps removed by a hand-made list.
+See section 5 of the paper. In short: two groups, one region, no simulation of detection power, extreme-cell edge metrics (conclusions checked under five metrics in version 2), identifications not checked, introduced herps removed by a hand-made list.
 
 ## Licence
 
