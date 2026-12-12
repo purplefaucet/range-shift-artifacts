@@ -1,0 +1,10 @@
+all US+CA Orthoptera                          p1=  134921 p2=  523137
+species-level                                 p1=  109571 p2=  495464
+not NOT_DETECTED                              p1=  109571 p2=  495464
+has coordinates                               p1=   82985 p2=  476555
+not 0,0                                       p1=   82985 p2=  476555
+ p1 uncertainty NA share 0.305
+uncertainty <=10 km or missing                p1=   74497 p2=  435606
+no fossil/living                              p1=   74497 p2=  435606
+east of 100W, >=24N                           p1=   20553 p2=  289671
+deduplicated species-site-year                p1=    8366 p2=  271874

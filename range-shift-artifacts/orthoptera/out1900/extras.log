@@ -1,0 +1,27 @@
+period-1 years, species-level records in US+CA (any longitude): 305399 share with coordinates 0.787
+period-2 same, share with coordinates 0.962
+records by period x source
+src     Other  Specimen  iNaturalist     All
+period                                      
+1         511     26675           56   27242
+2         388      6069       265417  271874
+All       899     32744       265473  299116
+species per period {1: 585, 2: 598}
+occupied cells per period {1: 556, 2: 686}
+record latitude quantiles by period
+          0.1    0.5    0.9
+period                     
+1       29.57  37.54  44.10
+2       28.95  38.13  44.34
+record latitude quantiles by source (all periods)
+               0.1    0.5    0.9
+src                             
+Other        28.62  39.55  41.75
+Specimen     29.39  36.32  44.22
+iNaturalist  28.98  38.40  44.34
+share north of 42N by period {1: 0.239, 2: 0.257}
+share north of 45N by period {1: 0.067, 2: 0.067}
+raw n 187 mean 0.406
+RAW NULL: mean=1.514 2.5-97.5%=(1.313,1.769)
+raw, common cells only: n 186 mean 0.24
+raw with minc=5: n 258 mean 0.473

@@ -1,0 +1,24 @@
+rows raw 1113768 clean east NA in periods 299116 {1: 27242, 2: 271874}
+iNat share by period {1: 0.002, 2: 0.976}
+specimen share by period {1: 0.979, 2: 0.022}
+common cells 544 records in them 295374 matched records per period 25803
+species raw 187 species matched 173
+RAW (no effort matching): n=187 mean=0.406 deg lat, median=0.667, 95%CI=(-0.027,0.824), north=102 south=67 zero=18, wilcoxon p=0.0133
+EFFORT-MATCHED: n=173 mean=-0.604 deg lat, median=-0.333, 95%CI=(-1.040,-0.169), north=66 south=87 zero=20, wilcoxon p=0.0327
+NULL (labels shuffled): mean=-0.787, 2.5-97.5%=(-1.065,-0.435); observed minus null mean=0.183
+                  count   mean  median
+family                                
+Acrididae            95 -1.684  -1.000
+Gryllacrididae        1  0.333   0.333
+Gryllidae             7  2.381   2.000
+Gryllotalpidae        3 -0.778  -0.667
+Myrmecophilidae       1  2.333   2.333
+Oecanthidae          13  1.077   1.000
+Rhaphidophoridae      2 -1.000  -1.000
+Romaleidae            2  1.333   1.333
+Tetrigidae            6 -1.750  -1.917
+Tettigoniidae        35  0.819   1.000
+Tridactylidae         2  0.167   0.167
+Trigonidiidae         6  0.889   0.833
+top north {'Gryllodes sigillatus': 8.67, 'Conocephalus saltans': 5.33, 'Pyrgocorypha uncinata': 5.0, 'Oecanthus californicus': 5.0, 'Oecanthus fultoni': 4.0}
+top south {'Melanoplus packardii': -10.67, 'Melanoplus propinquus': -9.0, 'Nebulatettix subgracilis': -9.0, 'Paroxya atlantica': -8.0, 'Arphia granulata': -7.67}
